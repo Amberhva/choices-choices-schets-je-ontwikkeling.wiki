@@ -37,10 +37,10 @@ Accessibility, performance en responsiveness, willen we beide eigen maken. Wille
 We zijn er achter gekomen dat we op dezelfde level zitten qua valkuilen en goede punten (capaciteiten en beperkingen).
 
 ### Ik (Amber) over Nazneen
-Nazneen heeft een duidelijke en overzichtelijke tijdlijn gemaakt, waar ze bespreekt welke vaardigheden ze nog wilt verbeteren en wilt leren. Dit wil ze doen tijdens haar stage periode en de vrije ruimte. Na de studie wil ze beginnen bij een klein marketing-design bureau om zo sneller ervaring op te doen en technieken te beheersen.
+Nazneen heeft een duidelijke en overzichtelijke tijdlijn gemaakt, waar ze bespreekt welke vaardigheden ze nog wilt verbeteren en wilt leren. Dit wil ze doen tijdens haar stage periode en de vrije ruimte. Na de studie wilt ze beginnen bij een klein marketing-design bureau om zo sneller ervaring op te doen en technieken te beheersen.
 
 Nazneen haar valkuilen zijn JavaScript en het werken met een framework en CMS. Hier wil ze tijdens te stagen en vrije ruimte meer aandacht aan besteden. 
 
-Voor toegankelijkheid, performance en responsiveness wilt Nazneen zodanig beheersen dat het goed in haar systeem zit. Door jaar vorige opleiding, is Nazneen erg goed met design en kan ze haar weg gemakkelijk vinden met het ontwerpen van een nieuwe website en/of component. 
+Voor toegankelijkheid, performance en responsiveness wilt Nazneen zodanig beheersen dat het goed in haar systeem zit. Door haar vorige opleiding, is Nazneen erg goed met design en kan ze haar weg gemakkelijk vinden met het ontwerpen van een nieuwe website en/of component. 
 
 Na de bespreking zijn Nazneen en ik erachter gekomen dat we beiden dezelfde doelen en valkuilen hebben, waar we de komende tijd graag aan willen werken.
