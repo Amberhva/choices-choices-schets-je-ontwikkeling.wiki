@@ -18,3 +18,6 @@ Na de studie wil ik heel graag beginnen met werken. Graag zie ik mezelf werken b
 ![d3837584-ad0a-4ff3-bdcb-2f042e278a7b](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/8b9d481b-ac68-405d-a2d1-c94d458ca59f)
 
 ## Tijdlijn
+Ook heb ik een tijdlijn gemaakt met wat ik allemaal nog wil leren over de rest van het schooljaar om zo mijn einddoel te behalen.
+
+![93a64ff9-1c5b-4a07-a679-b1f8e8d67983](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/ca28ee39-d7f9-4145-b324-2846222f286a)
