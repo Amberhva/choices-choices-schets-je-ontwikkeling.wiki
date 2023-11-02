@@ -1,8 +1,15 @@
 ## Spinnenwebdiagram
 
-Voordat ik was begonnen met mijn praatplaat, heb ik eerst een spinnenwebdiagram gemaakt over mijn bewijslast. Ik heb de grote hoeveelheid criteria goede bewijslast verzameld tot nu toe. Op lerend vermogen mag ik echter veel meer bewijslast gaan verzamelen. 
+Voordat ik was begonnen met mijn praatplaat, heb ik eerst een spinnenwebdiagram gemaakt over mijn bewijslast. Ik zal hieronder mijn geschreven tekst uittypen:
 
-![d53899c7-4340-44f2-8821-8ddcf58ec18d](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/ae722878-781e-4ca8-8949-4a36d06aacd4)
+* Methodisch handelen - Methodisch handelen gaat zover goed. Alleen mijn rol meer vertellen tijdens de projectinrichting met de dev-lifecycle.
+* Samenwerken - Het samenwerken gaat goed maar moet proberen meer in te gaan op diversiteit binnen het team.
+* Communiceren - Documenteren en ontwerpkeuzes overbrengen heeft genoeg bewijslast. Luisteren en vat samen mag beter. Meet uitleggen geven over wat ik heb gedaan.
+* Probleemoplossend vermogen - Goed met het implementeren van tools en frameworks, ik kom wel tekort met het schetsen en het analyseren van een vraag. Betere bewijslast verzamelen.
+* Lerend vermogen - Ik volg enkele internationale ontwikkelingen, maar merk dat ik sterk tekort kom met bewijslast voor de andere criteria. Beter op letten!
+
+![589e7e5f-6f6e-40fb-8713-c2e1c17b7b83](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/3229ffe1-4c4f-4f10-ac79-f8a2b89ad025)
+
 
 ## Amber een jaar later
 
