@@ -23,7 +23,7 @@ Ook heb ik een tijdlijn gemaakt met wat ik allemaal nog wil leren over de rest v
 ![93a64ff9-1c5b-4a07-a679-b1f8e8d67983](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/ca28ee39-d7f9-4145-b324-2846222f286a)
 
 ## Uitwisselen tijdlijn - Nazneen & Amber
-Nazneen en ik hebben samen een duo gevormd en hebben naar elkaars tijdlijn gekeken. Tijdens de bespreking kwamen we erachter dat we veel soortgelijke doelen en valkuilen hebben. Ik zal hieronder een samenvatting van onze bespreking laten zien:
+Nazneen en ik hebben samen een duo gevormd en hebben naar elkaars tijdlijn bekeken. Tijdens de bespreking kwamen we erachter dat we veel soortgelijke doelen en valkuilen hebben. Ik zal hieronder een samenvatting van onze bespreking laten zien:
 
 ### Nazneen over mij (Amber)
 Amber heeft een duidelijke tijdlijn gemaakt, je kan goed zien aan welke skills ze wilt gaan werken tijdens de stage/vrije ruimte en meesterproef. Amber wilt later in een creative digital agency werken als Front-ender designer, ze wilt constant creatief uitgedaagd worden. 
