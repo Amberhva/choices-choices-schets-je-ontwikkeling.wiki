@@ -19,7 +19,7 @@ Na de studie wil ik heel graag beginnen met werken. Graag zie ik mezelf werken b
 
 ## Tijdlijn
 Ook heb ik een tijdlijn gemaakt met wat ik allemaal nog wil leren over de rest van het schooljaar om zo mijn einddoel te behalen.
-Bij Tools en Skils staat er: 
+Bij Tools en Skills staat er: 
 - JavaScript: werken met arrays en objecten, client side routing, functies maken, data structuren
 - Frameworks + CMS
 - Agile werken binnen een scrum team
