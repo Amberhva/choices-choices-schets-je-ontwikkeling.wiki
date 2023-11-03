@@ -19,6 +19,21 @@ Na de studie wil ik heel graag beginnen met werken. Graag zie ik mezelf werken b
 
 ## Tijdlijn
 Ook heb ik een tijdlijn gemaakt met wat ik allemaal nog wil leren over de rest van het schooljaar om zo mijn einddoel te behalen.
+Bij Tools en Skils staat er: 
+- JavaScript: werken met arrays en objecten, client side routing, functies maken, data structuren
+- Frameworks + CMS
+- Agile werken binnen een scrum team
+- Magento leren voor stage
+- GSAP + andere JavaScript animaties
+
+Bij Houding en Soft skills op HBO-niveau staat er:
+- Goede communicatie
+- Samenwerkingsvaardigheden
+- Tijdmanagement - aan deadlines houden
+- Probleem oplossend vermogen
+- Kritisch denken
+- Flexibiliteit en aanpassingsvermogen
+- Onderzoekend en leergierig
 
 ![93a64ff9-1c5b-4a07-a679-b1f8e8d67983](https://github.com/Amberhva/choices-choices-schets-je-ontwikkeling/assets/112861033/ca28ee39-d7f9-4145-b324-2846222f286a)
 
